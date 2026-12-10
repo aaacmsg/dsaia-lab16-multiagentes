@@ -1,0 +1,8 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> git push -u origin feat/prioridad
+remote: 
+remote: Create a pull request for 'feat/prioridad' on GitHub by visiting:        
+remote:      https://github.com/aaacmsg/dsaia-lab16-multiagentes/pull/new/feat/prioridad        
+remote: 
+To https://github.com/aaacmsg/dsaia-lab16-multiagentes.git
+ * [new branch]      feat/prioridad -> feat/prioridad
+branch 'feat/prioridad' set up to track 'origin/feat/prioridad'.
