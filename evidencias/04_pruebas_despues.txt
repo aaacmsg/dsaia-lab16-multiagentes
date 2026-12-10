@@ -1,0 +1,14 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python -m unittest discover -s tests -v
+test_agregar (test_tareas.TestTareas.test_agregar) ... ok
+test_filtrar_por_prioridad (test_tareas.TestTareas.test_filtrar_por_prioridad) ... ok
+test_filtrar_prioridad_invalida (test_tareas.TestTareas.test_filtrar_prioridad_invalida) ... ok
+test_prioridad_invalida (test_tareas.TestTareas.test_prioridad_invalida) ... ok
+test_prioridad_por_defecto_es_media (test_tareas.TestTareas.test_prioridad_por_defecto_es_media) ... ok
+test_prioridad_valida (test_tareas.TestTareas.test_prioridad_valida) ... ok
+test_regresion_pendientes_devuelve_todas (test_tareas.TestTareas.test_regresion_pendientes_devuelve_todas) ... ok
+test_titulo_vacio (test_tareas.TestTareas.test_titulo_vacio) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK

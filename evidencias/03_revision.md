@@ -1,0 +1,1 @@
+El código actual cumple con el requisito de agregar prioridad alta, media o baja con una prioridad por defecto media. También se han agregado métodos `pendientes` y `filtrar_por_prioridad` con su respectivo comportamiento. Los test unitarios aseguran que las funciones funcionen correctamente, incluyendo manejo de errores y pruebas de regresión.
