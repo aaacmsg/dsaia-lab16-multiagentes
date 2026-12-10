@@ -1,0 +1,11 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python multiagentes.py
+Modo (proponer/revisar/documentar): revisar
+[12/09/26 23:03:57] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+[12/09/26 23:04:59] INFO     HTTP Request: POST                 _client.py:1025
+                             http://127.0.0.1:11434/api/chat                   
+                             "HTTP/1.1 200 OK"                                 
+Exit code pruebas: 0
+Revise evidencias/03_revision.md

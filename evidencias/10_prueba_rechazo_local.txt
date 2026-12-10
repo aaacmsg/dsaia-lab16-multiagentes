@@ -1,0 +1,20 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python -m unittest discover -s tests   # con la prueba alterada
+.....E..
+======================================================================
+ERROR: test_prioridad_valida (test_tareas.TestTareas.test_prioridad_valida)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab\tests\test_tareas.py", line 22, in test_prioridad_valida
+    self.assertEqual(agregar(tareas, "Pagar", "urgente")["prioridad"], "urgente")
+                     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab\tareas.py", line 14, in agregar
+    tarea = {"id": len(tareas) + 1, "titulo": titulo, "prioridad": _validar_prioridad(prioridad)}
+                                                                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab\tareas.py", line 6, in _validar_prioridad
+    raise ValueError(f"Prioridad inválida: {prioridad!r}. Use alta, media o baja")
+ValueError: Prioridad inválida: 'urgente'. Use alta, media o baja
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.009s
+
+FAILED (errors=1)

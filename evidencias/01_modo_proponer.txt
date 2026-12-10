@@ -1,0 +1,13 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python multiagentes.py
+Modo (proponer/revisar/documentar): proponer
+[12/09/26 22:44:22] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+[12/09/26 22:52:22] INFO     HTTP Request: POST                 _client.py:1025
+                             http://127.0.0.1:11434/api/chat                   
+                             "HTTP/1.1 200 OK"                                 
+[12/09/26 23:01:47] INFO     HTTP Request: POST                 _client.py:1025
+                             http://127.0.0.1:11434/api/chat                   
+                             "HTTP/1.1 200 OK"                                 
+Revise 01_plan.md y 02_propuesta.md.

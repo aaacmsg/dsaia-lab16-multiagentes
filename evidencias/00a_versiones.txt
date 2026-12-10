@@ -1,0 +1,28 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python --version
+Python 3.14.3
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> git --version
+git version 2.53.0.windows.2
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> ollama --version
+ollama version is 0.40.21
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python -m pip show mcp ollama
+Name: mcp
+Version: 1.28.0
+Summary: Model Context Protocol SDK
+Home-page: https://modelcontextprotocol.io
+Author: Anthropic, PBC.
+Author-email: 
+License: MIT
+Location: C:\Users\aaacm\AppData\Roaming\Python\Python314\site-packages
+Requires: anyio, httpx, httpx-sse, jsonschema, pydantic, pydantic-settings, pyjwt, python-multipart, pywin32, sse-starlette, starlette, typing-extensions, typing-inspection, uvicorn
+Required-by: 
+---
+Name: ollama
+Version: 0.6.3
+Summary: The official Python client for Ollama.
+Home-page: https://ollama.com
+Author: 
+Author-email: hello@ollama.com
+License-Expression: MIT
+Location: C:\Users\aaacm\AppData\Roaming\Python\Python314\site-packages
+Requires: httpx, pydantic
+Required-by:

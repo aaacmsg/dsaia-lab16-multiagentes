@@ -1,0 +1,6 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python -m unittest discover -s tests   # tras restaurar
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

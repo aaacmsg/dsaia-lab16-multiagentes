@@ -1,0 +1,6 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python multiagentes.py
+Modo (proponer/revisar/documentar): documentar
+[12/09/26 23:09:45] INFO     HTTP Request: POST                 _client.py:1025
+                             http://127.0.0.1:11434/api/chat                   
+                             "HTTP/1.1 200 OK"                                 
+Revise evidencias/04_readme_sugerido.md

@@ -1,0 +1,23 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> grep -n -i -F -e token -e secret -e password -e api_key -e sk- -e os.system -e subprocess -e "eval(" -e "exec(" *.py tests/*.py .github/workflows/ci.yml
+multiagentes.py:8:import subprocess
+multiagentes.py:67:    pruebas = subprocess.run(
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> python -m unittest discover -s tests
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> git status --short
+ M tareas.py
+ M tests/test_tareas.py
+?? .github/
+?? .gitignore
+?? evidencias/
+?? mcp_requisitos.py
+?? multiagentes.py
+?? probar_mcp.py
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> git diff --check
+
+
+Revisión: la única coincidencia es subprocess en multiagentes.py (fase Revisor), que ejecuta un comando FIJO
+([sys.executable, -m, unittest, ...]) con timeout; nunca un comando generado por el modelo. Sin claves, tokens ni datos personales.
