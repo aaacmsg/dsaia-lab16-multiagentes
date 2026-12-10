@@ -18,8 +18,7 @@ class TestTareas(unittest.TestCase):
 
     def test_prioridad_valida(self):
         tareas = []
-        # PRUEBA DE RECHAZO (paso 31): exige una prioridad NO definida en el requisito
-        self.assertEqual(agregar(tareas, "Pagar", "urgente")["prioridad"], "urgente")
+        self.assertEqual(agregar(tareas, "Pagar", "alta")["prioridad"], "alta")
 
     def test_prioridad_invalida(self):
         tareas = []
