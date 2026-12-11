@@ -1,0 +1,13 @@
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> gh run download 48470432522 -n paquete-lab -D ..\_artefacto_lab16
+
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> Get-ChildItem -Recurse ..\_artefacto_lab16 -Name
+tareas.py
+PS C:\Users\aaacm\Downloads\labs_dsaia\multiagentes_lab> git log --oneline --graph -7
+*   c44e7c5 Merge PR #1: prioridades con revisión multiagente y CI
+|\  
+| * 1eb2c6c Agregar evidencias de publicación y prueba de rechazo
+| * 2c76c90 Restaurar prueba de prioridad válida tras la prueba de rechazo
+| * 9e5b92c Prueba de rechazo: exigir prioridad no definida (temporal)
+| * 1a66a71 Prioridades con revisión multiagente y CI
+|/  
+* b487a84 Base de gestor de tareas
